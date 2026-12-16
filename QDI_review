@@ -1,1 +1,8 @@
-Test file
+<head>
+Quaternary geological borings review for the Twin Cities Metro Area Urban Soil Survey Project
+</head>
+<body>
+This document is to track the review of Minnesota Geological Survey's QDI database. This data may be able to enhance our understanding, delineation, and description of quaternary landforms and soil parent materials in the Twin Cities Metro Area Urban Soil Survey (TCMA USS) area of interest (AOI).
+THe QDI exists as a geodatabase (gdb) with a point layer of coring locations by many contributors over a long period of time in the TCMA. There is an associated stratigraphy table that can be linked to the QDI point map by a shared column called "RelateID"
+
+</body>
