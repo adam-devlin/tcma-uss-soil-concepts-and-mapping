@@ -12,5 +12,64 @@ Because of the varying detail and quality of the data associated with each borin
 <p>
 The borings will be reviewed according to their locations w/in the TCMA's geomorphic areas defined by the TCMA USS project team. The primary focus will be the Till-Outwash geomorphic area, as these area compose a large surface area of the metro including some of the most complex topography in the AOI. As well, Till-Outwash units remain undersampled, so the QDI could play a vital role in determining the best soils to represent their extent. This review is just one approach to filling TCMA USS project spatial gaps, as consideration should also be given to data sources that will help determine the level of anthropogenic influence including DEM derivatives and land use/land cover/impervious surface layers. These supplemental sources have been developed or are currently in development by the project team. Manual review will be done by subsetting the QDI points to each geomorphic surface. The RelateIDs of each subset will then be used to attach the associated stratigraphy to each point (not all points contain an associated stratigraphy) The Geomorphic surface will then be broken up into related "chunks" based on geographic proximity, shared relief, etc. to break up the manual review into manageable pieces. In some cases, subchunks will be used where spatial extent and QDi point data availability allow. Each surface, chunk, and subchunk will have a section in this document to record findings. A brief description of the chunks with a geographic location, dominant land uses, and asociated quaternary geological units will be recorded. Important findings to record for each chunk will include approximate proportion of parent materials in the upper seven feet of the stratigraphy; common textures, colors, and other properties of the upper seven feet; and best assessment of landscape+landform. These interpretations will be sourced from the soil survey manual, fieldbook for describing and sampling soils, and the regional geomorphic guidebook to maintain consistency in these qualitative descriptions. Each interpretation will be supported by the associated RelateID(s) to allow for reference of the QDI points.  
 </p>
+
+<h2>Till-Outwash Chunks</h2>
+<h3> Burnsville </h3>
+
+<h4> Burnsville - terrace </h4>
+<p> 
+Location: South metro, above the south banks of the Minnesota river. Northwest of I-35E corridor.
+<br> Land uses: Dominantly low-mid density suburban residential with commercial/industrial developments on the west and north perimeter. 
+<br> Quaternary Geological units: (Dakota QGS) ntm - Twin Cities member till, SL to L, Cromwell fm. incorporated into Villard Member of the New Ulm fm.
+
+</p>
+<h4> Burnsville - moraine </h4>
+<p> 
+Location: On St. Croix moraine. Around and southeast of I-35E and I-35W junction.
+<br> Land uses: Split of commercial and low density suburban residential development
+<br> Quaternary Geological units: (Dakota QGS) ntm - Twin Cities member till, SL to L, Cromwell fm. incorporated into Villard Member of the New Ulm fm. csm - Cromwell fm. on the St. Croix moraine. Hummocky SL till deposits.
+
+</p>
+<h3> Rosemount </h3>
+<p> 
+Location: 
+<br> Land uses:  
+<br> Quaternary Geological units: (Dakota QGS) csm - Cromwell fm. on the St. Croix moraine. Hummocky SL till deposits. Small includions of hl - Holocene post glacial lakes
+
+</p>
+<h3> South Saint Paul </h3>
+<p> 
+Location: 
+<br> Land uses:  
+<br> Quaternary Geological units: (Dakota QGS) csg - Cromwell fm. Glaciofluvial ice-contact deposits; S, LS, and GR deposits on top of St. Croix moraine
+
+</p>
+<h3> South Washington County </h3>
+<h4> S Washington Co - Woodbury </h4>
+<h4> S Washington Co - Cottage Grove </h4>
+
+<h3> North Metro Lakes </h3>
+<h4> White Bear Lake </h4>
+<h4> Bald Eagle Lake - North Oaks </h4>
+<h4> Shoreview </h4>
+
+<h3> East Saint Paul </h3>
+<h4> Battle Creek RP </h4>
+<h4> Phalen - Dayton's Bluff </h4>
+
+<h3> Roseville - Falcon Heights </h3>
+
+<h3> Theodore Wirth Park </h3>
+
+<h3> Maple Grove </h3>
+
+<h3> Edina - Eden Prairie </h3>
+
+<h3> West Metro Lakes (Minnetonka, Medicine) </h3>
+
+<h3> Savage - Prior Lake </h3>
+
 </body>
+
+
 </html>
